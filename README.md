@@ -13,8 +13,8 @@ I am a **Data Scientist** based on Mexico City, and I am also a researcher affil
 * **EuLearn: A 3D database for learning Euler characteristics**  
   *Pablo Suárez-Serrato, **Rodrigo Fritz**, Víctor Mijangos, Anayanzi Martínez, Eduardo Velázquez Richards*  
   *Machine Learning: Science and Technology*, Vol. 7, No. 3, 030601 (2026)  
-  [![IOPscience](https://shields.io)](https://iopscience.iop.org/article/10.1088/2632-2153/ae622e)
-  [![arXiv](https://shields.io)](https://arxiv.org/abs/2505.13539)
+  [![IOPscience](https://shields.io)](https://iopscience.iop.org/article/10.1088/2632-2153/ae622e) |
+  [![arXiv](https://shields.io)](https://arxiv.org/abs/2505.13539) |
   [![Code](https://shields.io)](https://github.com/appliedgeometry/EuLearn_db)
 
 
